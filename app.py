@@ -23,7 +23,7 @@ def process_command(command_text, key):
     - "last_name": string (default "Roy")
     - "response": friendly confirmation message
     """
-    res = client.models.generate_content(model="gemini-2.5-flash", contents=prompt)
+    res = client.models.generate_content(model="gemini-3.5-flash", contents=prompt)
     clean_json = res.text.strip().replace("json", "").replace("", "")
     return json.loads(clean_json)
 
